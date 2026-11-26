@@ -4,7 +4,7 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Full-Stack developer
 --------------------
 
-I've been working as a programmer for 4 years, I have work experience with HTML, CSS, Bootstrap, JavaScript, jQuery, Angular, Node.js, PHP, Power Apps, Power Platform, Power BI, SharePoint REST API. I worked as a Front-End developer using Angular in a software called Farmingsoft. This application allows farmers to manage the products that are grown on their farms, keeping a history of the entire food process so that the user who buys these products can see what process the vegetable or fruit had by scanning a QR code on a Application developed in Ionic.
+I've been working as a programmer for 7 years, I have work experience with HTML, CSS, Bootstrap, JavaScript, jQuery, Angular, Node.js, PHP, Power Apps, Power Platform, Power BI, SharePoint REST API. I worked as a Front-End developer using Angular in a software called Farmingsoft. This application allows farmers to manage the products that are grown on their farms, keeping a history of the entire food process so that the user who buys these products can see what process the vegetable or fruit had by scanning a QR code on a Application developed in Ionic.
 
 * 🌍  I'm based in Colombia
 * ✉️  You can contact me at [juandavid918@gmail.com](mailto:juandavid918@gmail.com)
